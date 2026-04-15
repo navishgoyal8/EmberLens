@@ -1,0 +1,501 @@
+LOAN_ID,BORROWER_NAME,ADDRESS,EMAIL,PROPERTY_TYPE,LOAN_VALUE_USD,LATITUDE,LONGITUDE,CREDIT_SCORE,INTEREST_RATE,DURATION_YRS,STATUS
+NW-0000,Michael Mccann,08472 Ramirez Viaduct,wtaylor@example.com,Commercial,658000.0,34.7,-118.4,595,5.66,20,Active
+NW-0001,Kathy Hamilton,3013 Johnson Place,kfletcher@example.org,Residential,396000.0,33.7,-118.4,716,3.66,30,Active
+NW-0002,Jim Marshall,84814 Conner Square Suite 735,denise61@example.net,Residential,743000.0,34.6,-118.2,745,4.8,20,Active
+NW-0003,Adriana Rios MD,06222 Samuel Grove Suite 804,kenneth48@example.com,Industrial,1496000.0,33.8,-118.3,679,3.67,20,Active
+NW-0004,Daniel Jones,9957 Courtney Circle,diana46@example.org,Commercial,367000.0,34.1,-117.8,688,7.9,10,Active
+NW-0005,Mr. Brian Hall,344 Cooper Tunnel,rperez@example.net,Residential,367000.0,34.5,-118.3,752,4.72,30,Defaulted
+NW-0006,Peter Johnson,766 Avila Prairie Apt. 009,lthompson@example.com,Residential,1565000.0,33.9,-117.7,816,6.29,15,Active
+NW-0007,Erika Butler,501 Paul Mount,emily91@example.com,Residential,817000.0,34.6,-117.8,741,3.69,20,Paid Off
+NW-0008,Dana Lam,423 Villanueva Harbor,molinajames@example.com,Residential,304000.0,34.6,-118.7,795,6.83,15,Active
+NW-0009,Alex Wade,6428 Miller Via,jason60@example.org,Residential,683000.0,34.3,-117.7,843,5.12,15,Active
+NW-0010,Tonya Stout,991 Barton Square Apt. 985,alewis@example.org,Residential,305000.0,33.7,-118.8,842,7.99,10,Active
+NW-0011,Katherine Nelson,2832 Caleb Fields,bsharp@example.org,Residential,305000.0,34.0,-117.9,582,7.94,20,Active
+NW-0012,Rachel Chavez,11889 Randall Lane Suite 321,rhunt@example.org,Residential,537000.0,34.4,-118.5,607,5.13,30,Active
+NW-0013,Anna Owen,57190 Taylor Via Apt. 923,gonzalezmary@example.org,Commercial,96000.0,34.8,-117.8,728,8.0,20,Active
+NW-0014,Nathan Smith,92547 Michael Flat,eatoneric@example.org,Residential,111000.0,34.4,-117.8,607,8.48,15,Active
+NW-0015,Zachary Steele,556 Smith Vista Apt. 910,ashleylam@example.com,Residential,282000.0,34.0,-117.9,644,7.63,30,Paid Off
+NW-0016,Peter Booker,23084 Maria Crescent Apt. 490,perezlindsay@example.org,Residential,197000.0,34.4,-117.9,600,7.72,20,Active
+NW-0017,Andrew Mccormick,266 Stone Corners Suite 950,walkercole@example.com,Industrial,569000.0,34.3,-118.6,831,4.75,15,Defaulted
+NW-0018,Raymond Grant,52994 Carrie Parkways Suite 791,jdowns@example.com,Residential,214000.0,34.6,-118.8,814,6.38,15,Active
+NW-0019,Bryan Maldonado,6354 Jasmine Course,amy15@example.com,Residential,143000.0,33.8,-118.4,806,3.84,10,Active
+NW-0020,Molly Bauer DDS,568 Daniels Lights,carmen77@example.com,Industrial,1429000.0,34.5,-118.7,592,3.97,10,Active
+NW-0021,Matthew Parrish,99537 Foster Mountain Suite 858,gcole@example.com,Commercial,369000.0,34.3,-118.0,628,8.49,10,Active
+NW-0022,Susan Torres,531 Hale Loop,heatherellis@example.com,Commercial,467000.0,34.8,-118.5,697,5.13,15,Active
+NW-0023,Alexandra Sparks,9991 Bullock Stream,edwardsantonio@example.org,Residential,142000.0,34.1,-117.7,633,7.24,20,Active
+NW-0024,Larry Martinez,7472 David Mountains Suite 616,lorifoster@example.org,Residential,286000.0,34.4,-118.1,717,7.53,10,Active
+NW-0025,Debbie Villarreal,85150 Jermaine Trafficway,fostersteve@example.org,Commercial,483000.0,34.7,-117.9,632,7.79,20,Active
+NW-0026,Ashley Wood,5621 Lewis Flat Suite 128,davisjohn@example.org,Industrial,176000.0,33.8,-118.8,623,8.49,10,Active
+NW-0027,Gabriel Blackwell,005 Leslie Crest,mcook@example.com,Residential,598000.0,34.7,-117.8,632,4.71,30,Paid Off
+NW-0028,Scott Vazquez,5040 Harvey Inlet,brittanyreynolds@example.net,Residential,274000.0,34.5,-117.8,653,3.7,30,Paid Off
+NW-0029,Jocelyn Anderson,2290 Young Mill,crystalking@example.org,Residential,350000.0,33.8,-118.3,625,5.56,10,Defaulted
+NW-0030,Amanda Singh,01429 Murphy Mountains,jennifer71@example.com,Commercial,273000.0,34.0,-118.2,592,4.15,15,Defaulted
+NW-0031,Michael Wilson,1107 Jermaine Hollow,hardylori@example.net,Residential,1947000.0,34.5,-118.0,744,3.61,10,Active
+NW-0032,Paul Ellis,93766 Johnson Circle,krobinson@example.org,Residential,438000.0,33.8,-118.7,681,5.3,10,Active
+NW-0033,Michael Carter,4422 Ramos Manors Apt. 663,edecker@example.net,Residential,190000.0,34.3,-118.3,837,7.42,15,Paid Off
+NW-0034,Tiffany Houston,3221 Jose Ville,osalazar@example.org,Residential,854000.0,34.1,-118.4,717,6.33,30,Active
+NW-0035,Patricia Green,6205 Meagan Heights,bobbymiles@example.net,Residential,167000.0,34.4,-118.8,742,5.06,20,Active
+NW-0036,Gary Lambert,34487 Doyle Cape Suite 744,taylordenise@example.org,Residential,523000.0,33.8,-118.5,690,6.77,10,Active
+NW-0037,Mr. John Wolf,621 Odonnell Alley Suite 884,nmueller@example.org,Commercial,92000.0,34.7,-118.9,681,4.66,15,Active
+NW-0038,Billy Harris,48817 Peter Stream,jason16@example.net,Residential,153000.0,34.8,-118.9,596,3.57,10,Active
+NW-0039,David Miller,6983 Carter Plains Suite 230,rjohnson@example.org,Residential,518000.0,34.8,-118.8,847,7.32,15,Paid Off
+NW-0040,Philip Kim,972 Holt Ridge,ricardo59@example.org,Residential,799000.0,34.5,-117.7,761,6.62,20,Active
+NW-0041,Bethany Wright,8330 Elijah Centers Suite 511,stephaniewilson@example.net,Residential,507000.0,33.8,-118.2,603,7.31,20,Active
+NW-0042,Joshua Jones,7809 Sandoval Park,felicia02@example.net,Residential,403000.0,34.5,-117.7,608,3.69,30,Paid Off
+NW-0043,Anna Richardson,3703 Reed Cape,wpowell@example.org,Residential,348000.0,33.7,-118.4,750,7.69,15,Active
+NW-0044,Emily Stevens,844 Alexis Tunnel,michelleestrada@example.net,Residential,136000.0,33.7,-118.5,807,6.6,15,Active
+NW-0045,Adam Perkins,17647 Love Ville Apt. 613,moorekristina@example.com,Residential,249000.0,34.1,-118.3,767,6.32,30,Active
+NW-0046,Michael King,13228 Robert Spring,torreskevin@example.com,Residential,306000.0,34.2,-118.4,809,6.62,30,Active
+NW-0047,Tammy Peterson,4259 Lewis Pike,scott36@example.com,Industrial,1031000.0,34.5,-118.8,698,7.82,15,Paid Off
+NW-0048,Sarah Huffman,1135 Jacob Summit,carla67@example.net,Residential,582000.0,34.5,-118.1,735,6.43,30,Active
+NW-0049,Rebecca Everett,787 Daniel Creek,sarah06@example.net,Commercial,108000.0,34.2,-118.7,754,6.4,20,Paid Off
+NW-0050,Kathy Fletcher,64883 Cummings Flats,julia96@example.net,Residential,573000.0,34.0,-118.1,683,8.45,10,Active
+NW-0051,Rebecca Davis,6679 Smith Radial,amberwalters@example.org,Commercial,325000.0,34.8,-118.1,671,7.28,20,Paid Off
+NW-0052,Colleen Hansen,72058 Edward Station,bettynoble@example.net,Commercial,257000.0,34.2,-118.8,765,5.71,30,Defaulted
+NW-0053,Bonnie Wood,97425 Kimberly Vista Apt. 493,berrycynthia@example.org,Residential,722000.0,34.2,-118.9,760,7.04,15,Defaulted
+NW-0054,Katie Gill,89701 Benjamin Ville,ashleysanders@example.com,Residential,1009000.0,33.9,-117.9,749,5.45,15,Active
+NW-0055,Mrs. Amy Mckenzie,31817 Phillips Spurs,brian02@example.org,Residential,932000.0,34.6,-118.4,766,4.64,20,Paid Off
+NW-0056,Angela Garcia,77774 Holt Cliffs,orozcojacqueline@example.com,Residential,226000.0,34.5,-118.9,754,6.48,15,Active
+NW-0057,Julie Riley,6139 Thomas Island Suite 211,garrettcameron@example.net,Industrial,345000.0,33.9,-117.7,801,8.14,30,Active
+NW-0058,Larry Brown,2236 Matthew Expressway Apt. 023,seankelly@example.com,Commercial,577000.0,33.8,-118.9,812,8.15,20,Defaulted
+NW-0059,Sheri Cervantes,4201 Johnson Terrace,tracy49@example.org,Industrial,966000.0,34.4,-118.0,741,5.21,15,Active
+NW-0060,Ashley Gutierrez,1613 Julie Land,burtonrandall@example.com,Residential,302000.0,34.4,-117.7,713,6.14,10,Paid Off
+NW-0061,Cheryl Chapman MD,90495 Parks Square Suite 393,kingstacey@example.com,Commercial,381000.0,34.0,-118.6,803,4.56,10,Active
+NW-0062,Robert Thomas,8209 Alison Path,rgonzales@example.net,Industrial,183000.0,34.7,-118.8,732,8.48,30,Active
+NW-0063,April Garcia,093 Campbell Burg Apt. 711,wtucker@example.net,Residential,170000.0,33.9,-118.8,612,8.41,15,Active
+NW-0064,Angela Wilson,76658 Nicholas Springs,heidi22@example.net,Residential,847000.0,34.2,-118.6,634,6.75,30,Active
+NW-0065,Steven Phillips,540 Scott Overpass,aaron70@example.com,Commercial,1309000.0,34.7,-118.8,586,7.52,20,Active
+NW-0066,Gail Taylor,39201 Howell Ridge Suite 701,elizabethscott@example.org,Residential,418000.0,34.2,-118.1,823,7.08,10,Active
+NW-0067,Laura Ortiz,53314 Robert Mount,kellyarnold@example.com,Commercial,987000.0,34.4,-118.9,705,6.47,20,Active
+NW-0068,Nathaniel Carroll,7633 Melinda Valley Suite 909,michaelgraham@example.com,Residential,591000.0,34.1,-118.3,591,3.77,15,Active
+NW-0069,Julie Rowe,992 Beth Brook Apt. 725,timothy06@example.net,Commercial,264000.0,34.0,-117.7,595,5.77,30,Active
+NW-0070,Brianna Sullivan,1167 Samuel Lane Apt. 040,briansanders@example.net,Residential,591000.0,34.8,-117.9,787,6.87,30,Active
+NW-0071,Heather Miller,016 Leslie Drive Apt. 341,pchang@example.net,Residential,1514000.0,34.2,-118.2,622,6.89,30,Active
+NW-0072,Bryan Moore,7364 Cynthia Valleys,rodriguezjordan@example.com,Residential,430000.0,34.7,-118.6,714,5.37,20,Active
+NW-0073,Christopher Jenkins,30736 Richard Fork,kbarnes@example.net,Commercial,1547000.0,34.0,-118.1,807,8.21,10,Active
+NW-0074,Michael Hinton,0025 Stephanie Gardens Apt. 782,agordon@example.com,Commercial,54000.0,33.9,-118.3,690,4.34,20,Paid Off
+NW-0075,April Davis,96742 Brown Isle,charles43@example.com,Residential,854000.0,33.7,-118.4,739,6.0,20,Paid Off
+NW-0076,Nancy Hanson,628 Anthony Spur Apt. 234,mistywolf@example.net,Residential,474000.0,34.4,-118.8,843,6.95,15,Active
+NW-0077,Sara Valdez,7545 Thomas Lakes Suite 613,john42@example.net,Commercial,348000.0,34.1,-117.8,804,6.99,15,Active
+NW-0078,Regina Cross,824 Kyle Wells Suite 703,quinnjennifer@example.net,Residential,476000.0,34.7,-118.4,796,6.74,15,Paid Off
+NW-0079,Jillian Hanson,475 Miller Trail Apt. 325,hernandezmichelle@example.org,Commercial,90000.0,34.2,-118.7,624,4.88,10,Active
+NW-0080,Connor Lewis,30244 Angel Views Apt. 852,reginacollier@example.net,Residential,371000.0,34.8,-118.5,793,4.28,10,Active
+NW-0081,Joel Vargas,607 Martinez Creek Suite 671,iaguilar@example.org,Residential,589000.0,33.9,-118.4,638,6.68,15,Active
+NW-0082,Jennifer Brown,60944 Welch Inlet Suite 024,mcguiremichael@example.org,Residential,1443000.0,34.7,-117.9,711,6.5,15,Defaulted
+NW-0083,Andrew Moore,76075 Andrews Path,zanderson@example.com,Residential,292000.0,34.6,-118.0,683,4.4,10,Active
+NW-0084,Steven Huang,16774 Rhodes Vista Suite 977,bianca78@example.com,Commercial,232000.0,34.5,-117.9,774,7.03,30,Active
+NW-0085,Nicole Hudson,64003 Kyle Villages,zjones@example.net,Residential,296000.0,34.6,-118.9,736,5.78,10,Paid Off
+NW-0086,Michael Jones,6425 Green Parkway Suite 795,mathismichael@example.net,Residential,920000.0,34.5,-118.4,677,6.84,10,Paid Off
+NW-0087,Joel Roach,90108 Sophia Ports,kevin68@example.net,Commercial,576000.0,34.4,-118.3,805,7.69,10,Active
+NW-0088,Robert Lane,6528 Kimberly Ports,jennifergilbert@example.org,Residential,290000.0,33.8,-118.9,784,4.35,15,Active
+NW-0089,Kyle Reed DVM,25566 Ferguson Glens Suite 115,edwinpayne@example.org,Residential,667000.0,33.7,-118.6,658,3.6,30,Defaulted
+NW-0090,Erin Collins,1489 Johnson Highway Apt. 899,sarah68@example.net,Industrial,478000.0,34.7,-118.0,703,7.4,10,Active
+NW-0091,Amy Rodriguez,9938 Welch Inlet Apt. 830,ryan50@example.org,Commercial,960000.0,34.4,-118.8,797,6.55,15,Active
+NW-0092,Jason Thomas,06400 Robinson Forge,john92@example.com,Residential,252000.0,34.6,-118.3,583,7.0,20,Active
+NW-0093,Eric Stevens,513 King Pines,angela01@example.org,Industrial,340000.0,34.2,-118.7,669,7.69,20,Paid Off
+NW-0094,Paula Salazar,5795 Rowe Mews Suite 544,bjohnson@example.org,Commercial,323000.0,33.8,-118.9,683,7.51,10,Active
+NW-0095,Michael White,11318 Mikayla Extensions Apt. 784,danielgonzalez@example.net,Residential,137000.0,33.8,-118.6,698,8.3,20,Defaulted
+NW-0096,Nathan Ford,89482 Mccullough Extension,claire46@example.org,Residential,561000.0,34.5,-117.7,712,6.18,30,Paid Off
+NW-0097,James Gutierrez,69773 Dylan Haven Suite 835,medinapatricia@example.org,Commercial,545000.0,34.2,-117.9,675,5.94,20,Active
+NW-0098,Sandra Hogan,4690 Laura Row Suite 143,laurabradley@example.com,Commercial,444000.0,33.9,-117.7,722,5.51,20,Active
+NW-0099,Angelica Peterson,992 Franklin Fords Suite 567,shelby92@example.com,Residential,367000.0,34.2,-118.3,607,4.27,30,Active
+NW-0100,Christian Morgan,8296 Brian Lake Suite 230,andreaandersen@example.org,Commercial,143000.0,33.8,-118.8,812,6.36,10,Active
+NW-0101,Anne Carlson,0324 Raymond Place Apt. 181,kyleking@example.com,Commercial,316000.0,34.3,-118.2,596,4.89,10,Active
+NW-0102,Leah Strong,4880 Barnes Ridges,genestevens@example.org,Residential,336000.0,34.0,-118.4,638,8.11,30,Defaulted
+NW-0103,Michael Wilson,8616 Adriana Lakes Suite 968,ekeller@example.net,Residential,233000.0,34.6,-117.9,669,6.42,30,Active
+NW-0104,Heather Brown MD,7503 Ashley Harbor Suite 577,hollymiller@example.com,Residential,389000.0,34.0,-118.8,778,6.46,30,Paid Off
+NW-0105,Shawn Liu,7579 Ramos Shore Apt. 830,rtyler@example.com,Commercial,611000.0,34.2,-118.3,605,5.27,20,Active
+NW-0106,Juan Rhodes MD,49124 Harrison Estates,taylor13@example.net,Residential,2001000.0,33.7,-118.8,604,3.76,30,Active
+NW-0107,Alyssa Smith,170 Smith Plains,diane13@example.com,Residential,509000.0,33.8,-118.5,846,3.66,15,Active
+NW-0108,Michael Jacobs,06716 Elizabeth Square,ubryant@example.com,Commercial,544000.0,34.1,-118.0,760,5.62,20,Active
+NW-0109,Amber Morales,93101 Davis Brooks Suite 804,pjohnson@example.com,Commercial,417000.0,34.2,-118.3,647,3.92,10,Active
+NW-0110,Danielle Baldwin,1122 Maxwell Cliffs Suite 082,rivasalexander@example.org,Residential,95000.0,34.4,-118.5,628,6.53,10,Active
+NW-0111,Scott Moon,261 Hall Neck,kperkins@example.com,Commercial,433000.0,34.0,-118.4,754,7.9,10,Active
+NW-0112,Cameron Richards,358 Cox Estate,greerdavid@example.net,Residential,464000.0,34.5,-118.4,631,7.91,20,Active
+NW-0113,David Olson,4151 Melissa Cliff,uchen@example.org,Commercial,3174000.0,34.6,-117.9,681,6.8,15,Active
+NW-0114,Charles Lester,492 Foley Walks Apt. 665,thomasjenkins@example.com,Residential,379000.0,34.6,-117.8,795,4.56,30,Active
+NW-0115,Jason Bush,097 Erica Fords,erinhunter@example.com,Residential,563000.0,33.7,-117.7,767,7.81,30,Active
+NW-0116,Cheryl Edwards,31241 Brown Inlet Suite 219,oburton@example.com,Commercial,430000.0,34.2,-117.9,636,7.93,10,Paid Off
+NW-0117,Ebony Roman,38039 Morris Viaduct Apt. 024,osantana@example.org,Residential,174000.0,33.8,-118.5,626,4.48,10,Active
+NW-0118,Daniel Hernandez,78347 Gray Parks,jamesvazquez@example.net,Residential,1104000.0,34.0,-118.1,738,7.19,20,Active
+NW-0119,Ashley Mitchell,112 Raymond Lodge,kcook@example.net,Commercial,807000.0,34.8,-118.4,753,4.93,15,Active
+NW-0120,Richard Howe,21602 Donald Mountains,april09@example.org,Commercial,833000.0,33.9,-118.6,821,7.51,30,Active
+NW-0121,Mark Burns,051 Kristi Station Apt. 178,ureyes@example.org,Commercial,214000.0,34.2,-117.9,820,8.49,20,Active
+NW-0122,Samantha Bryant,133 Brandt Mount Apt. 218,melissa41@example.org,Commercial,1359000.0,34.4,-118.9,584,3.65,30,Active
+NW-0123,Linda Spencer,81138 Stewart Row Apt. 658,mark72@example.net,Residential,144000.0,34.5,-117.8,663,7.99,10,Active
+NW-0124,Ronald Watson,585 Michael Road Apt. 008,amorris@example.com,Residential,707000.0,34.3,-118.4,827,6.61,30,Active
+NW-0125,David Barnes,50101 Emma Pine Suite 924,narnold@example.net,Residential,2552000.0,33.7,-118.1,633,8.37,15,Active
+NW-0126,Michelle Lowe,58190 Brenda Fields Apt. 870,joseph16@example.net,Residential,200000.0,34.1,-118.1,740,5.83,15,Active
+NW-0127,Jenna Santiago,673 Jessica Passage,uthompson@example.org,Industrial,281000.0,34.3,-117.8,805,7.74,10,Active
+NW-0128,Gabrielle Mcgee,87347 Grant Brook Suite 421,kirstenbrown@example.net,Residential,479000.0,33.8,-118.1,594,3.81,15,Paid Off
+NW-0129,Katherine Coffey,38551 Johnny Junction Apt. 513,oconnelllaura@example.com,Residential,296000.0,34.1,-118.2,803,5.18,15,Active
+NW-0130,Summer Perry,59967 Jonathan Crossing Suite 680,kennethmann@example.net,Residential,128000.0,33.7,-118.9,640,3.84,20,Active
+NW-0131,Paula Jones,93435 Diaz Freeway,atorres@example.org,Industrial,467000.0,33.8,-118.3,701,8.38,30,Active
+NW-0132,Karen Jones,77685 Chavez Points,amylam@example.com,Residential,189000.0,34.1,-118.8,625,7.58,10,Active
+NW-0133,Edward Robinson,12680 Smith Road,brownrobert@example.net,Residential,646000.0,33.8,-118.0,641,7.76,10,Active
+NW-0134,Kimberly Harris,7543 Andrea Throughway,randall66@example.net,Residential,212000.0,34.3,-118.3,665,8.19,10,Active
+NW-0135,Ashley Vargas,73211 Cheryl Garden Suite 642,andrew40@example.com,Commercial,1529000.0,34.5,-118.1,789,3.93,10,Active
+NW-0136,Colleen Frye,247 Collins Union Apt. 031,clarkjohn@example.net,Residential,236000.0,34.6,-118.9,657,5.43,10,Active
+NW-0137,Stephanie Brooks,881 Hensley Prairie Apt. 774,bradleymorrison@example.org,Commercial,342000.0,33.9,-118.8,781,3.86,15,Active
+NW-0138,Cindy Carter,374 Haley Rest,schultzrobert@example.com,Industrial,848000.0,33.9,-118.0,802,4.55,20,Active
+NW-0139,Pamela Mcclure,9332 Angela Pass,kenneth90@example.org,Residential,165000.0,33.8,-118.9,801,4.65,10,Active
+NW-0140,Christopher Shelton,48869 Hartman Port Suite 384,meagan40@example.com,Commercial,531000.0,34.4,-118.9,582,5.85,20,Active
+NW-0141,Michael Flores,136 Coleman Lodge,lauramoore@example.org,Industrial,1259000.0,34.5,-118.9,585,4.84,20,Active
+NW-0142,Mark Jackson,499 Jessica Mission,brittany53@example.com,Commercial,122000.0,33.7,-117.7,672,4.0,15,Defaulted
+NW-0143,Mandy Wall,74756 Michael Expressway,bbarnes@example.net,Residential,513000.0,34.7,-118.0,587,4.34,10,Active
+NW-0144,Matthew Flores,1023 Velez Square Apt. 264,andrewssusan@example.org,Residential,545000.0,33.8,-118.5,814,4.24,15,Active
+NW-0145,Keith Evans,9278 Megan Extensions,oallen@example.net,Commercial,827000.0,34.3,-118.6,687,8.37,10,Active
+NW-0146,Tracy Wu,54655 Fisher Lights Suite 620,whitneyanderson@example.com,Residential,164000.0,34.5,-118.5,740,7.3,15,Paid Off
+NW-0147,Jeremy Stevenson,83595 Mccullough Ports Apt. 840,vanessajacobs@example.org,Commercial,154000.0,34.7,-117.9,788,8.34,20,Active
+NW-0148,Nathan Collins,9771 Brian Highway,etrujillo@example.net,Industrial,672000.0,34.5,-118.1,819,5.7,10,Active
+NW-0149,Diana Fields,5920 John Inlet Suite 590,lauren91@example.com,Industrial,561000.0,34.6,-118.7,629,4.89,30,Active
+NW-0150,Christopher Downs,2155 Thomas Glens Apt. 900,larryberger@example.org,Residential,541000.0,34.1,-118.7,590,7.49,20,Active
+NW-0151,Eric Fox,39558 Obrien Stravenue,william22@example.com,Residential,584000.0,34.6,-118.8,735,5.13,30,Active
+NW-0152,John Jacobs,31845 Alexander Hills Suite 993,christopher79@example.com,Industrial,257000.0,33.8,-118.1,649,5.0,20,Active
+NW-0153,Gary Gallagher,5699 Michael Vista,maldonadodavid@example.com,Commercial,533000.0,34.7,-118.0,748,4.66,15,Paid Off
+NW-0154,Christopher Alexander,741 Vazquez Corners Apt. 559,michael46@example.net,Residential,559000.0,34.3,-118.6,647,4.15,10,Active
+NW-0155,Jennifer Graham,917 Jane Ridges,brentmartinez@example.org,Industrial,250000.0,34.6,-118.9,831,4.78,20,Active
+NW-0156,Joe Thomas,0736 Ward Fields Suite 864,karlgarcia@example.org,Commercial,1968000.0,34.2,-118.8,627,5.28,15,Paid Off
+NW-0157,Billy Cortez,72292 Paul Meadows Suite 038,teresa30@example.net,Residential,646000.0,34.4,-117.7,763,6.87,10,Active
+NW-0158,Nicole Patel,0109 Baker Lodge,andersoncarlos@example.com,Residential,171000.0,34.3,-118.6,766,3.81,10,Active
+NW-0159,Debra Rasmussen,63123 Malone Ridge Suite 176,hali@example.net,Residential,748000.0,34.5,-118.0,669,4.55,20,Active
+NW-0160,Hannah Melendez,32019 Mary Orchard Apt. 266,dgonzalez@example.com,Residential,203000.0,33.8,-118.1,718,7.55,10,Active
+NW-0161,Matthew Tran,712 Hubbard Haven,gregoryflores@example.com,Residential,830000.0,33.8,-118.5,668,4.23,20,Active
+NW-0162,Robert Morales,1613 Cameron Union,matthewjones@example.net,Commercial,1118000.0,34.0,-118.7,598,5.21,10,Paid Off
+NW-0163,Jessica Long,271 Hunt Island Suite 911,elizabethfuller@example.net,Residential,229000.0,33.9,-118.8,733,7.82,30,Active
+NW-0164,Julia Chang,30595 Brian Avenue Suite 135,jodyhoward@example.net,Residential,956000.0,34.7,-118.2,839,4.27,15,Active
+NW-0165,Michael Vaughan,626 Underwood Shores,sjackson@example.com,Residential,616000.0,33.9,-117.9,687,3.91,30,Active
+NW-0166,Angela Robinson,9410 Lewis Spring,stacyhoward@example.net,Residential,854000.0,34.8,-118.1,638,5.92,20,Defaulted
+NW-0167,Claudia Gonzales,2307 Melissa Loaf,john00@example.com,Industrial,2018000.0,34.1,-118.3,704,5.01,30,Paid Off
+NW-0168,Anthony Mckay,522 Daniel Route,nashjessica@example.net,Residential,364000.0,33.9,-118.9,686,6.32,20,Defaulted
+NW-0169,Thomas Stone,36971 Kenneth Forges Apt. 542,vanessacook@example.net,Residential,242000.0,34.6,-117.7,824,7.52,10,Active
+NW-0170,Lynn Dunlap,44308 Smith Mills,cmartinez@example.net,Commercial,217000.0,34.4,-117.9,826,4.19,10,Active
+NW-0171,Rachel Hill,580 Natalie Skyway,lucasamanda@example.net,Residential,230000.0,34.2,-118.6,587,6.4,20,Active
+NW-0172,Jessica Cochran,80967 Richard Spring,eddie60@example.net,Residential,416000.0,34.3,-117.7,720,6.03,30,Active
+NW-0173,Hector Miller,73805 Mcdonald Points Apt. 295,nancy38@example.com,Residential,581000.0,34.5,-118.2,587,4.22,10,Active
+NW-0174,Sydney Richardson,01315 Mason Forks,ibrown@example.org,Residential,552000.0,34.0,-118.2,673,6.62,15,Active
+NW-0175,Tyler Turner,19979 Sean Summit,sharonpowers@example.org,Residential,857000.0,34.8,-118.0,618,4.87,10,Active
+NW-0176,Susan James,0028 Jones Village Suite 545,sara43@example.org,Residential,447000.0,34.8,-117.9,660,5.94,15,Active
+NW-0177,Kristin Lamb,15615 Craig Fork Apt. 558,kdelgado@example.net,Residential,1415000.0,34.4,-118.1,766,3.91,30,Active
+NW-0178,Carlos Pearson,17703 Braun Lock,robert19@example.com,Industrial,358000.0,33.9,-118.8,663,5.8,15,Active
+NW-0179,Rhonda Johnson,38283 Silva Points Suite 103,wilsonyvette@example.net,Residential,3899000.0,34.4,-118.5,667,5.03,15,Active
+NW-0180,David Moses,5526 William Shores,zachary09@example.org,Residential,730000.0,33.8,-117.7,821,7.61,15,Active
+NW-0181,Jonathan Schaefer,22118 Kim Corners Suite 748,michelle79@example.net,Commercial,223000.0,33.7,-118.7,672,3.78,15,Active
+NW-0182,Jeffrey Henry,113 Jackson Manor,david47@example.com,Residential,188000.0,34.0,-118.5,665,5.59,10,Defaulted
+NW-0183,Stephanie Warner,01978 Benjamin Plains,owensgregory@example.org,Commercial,651000.0,34.2,-118.4,623,5.79,15,Active
+NW-0184,Christine Ortega,55792 Clark Forge Suite 365,etaylor@example.com,Residential,370000.0,34.7,-118.4,716,7.13,10,Active
+NW-0185,Lisa Baker,22252 Kevin Ridges,reynoldsheather@example.net,Industrial,783000.0,34.5,-118.2,653,6.37,15,Active
+NW-0186,Angela Alvarez,715 Haynes Squares Apt. 009,morgan86@example.com,Residential,646000.0,34.5,-117.7,615,6.84,20,Paid Off
+NW-0187,Colleen Porter,17910 Martinez Greens,cynthia52@example.com,Residential,417000.0,34.2,-118.6,680,7.39,30,Active
+NW-0188,Bailey Johnson,384 Martin Via Suite 256,morgansteven@example.com,Residential,225000.0,34.1,-118.8,735,7.81,15,Active
+NW-0189,William Alvarado,6680 Griffith Extension,josephmarshall@example.net,Industrial,132000.0,34.1,-118.7,834,5.07,20,Active
+NW-0190,Diana Moreno,1816 Chavez Port,lisa83@example.org,Residential,310000.0,34.8,-117.8,750,6.19,15,Active
+NW-0191,Danny Hughes,8439 Daniel Station,davidstephens@example.net,Residential,878000.0,33.7,-118.1,795,7.7,15,Active
+NW-0192,Ryan Snyder,4888 Melissa View,valerie33@example.com,Residential,525000.0,34.7,-118.6,749,8.45,15,Active
+NW-0193,Sylvia Henson,752 Jonathan Pass,clarkangela@example.org,Commercial,163000.0,34.3,-117.9,831,7.95,20,Paid Off
+NW-0194,Angela Snow,507 Vanessa Prairie Suite 460,nicholas11@example.org,Residential,508000.0,34.2,-117.8,634,5.36,30,Active
+NW-0195,Nicole Berry,80710 Christina Manors Apt. 360,scott79@example.net,Commercial,602000.0,34.5,-117.8,670,4.48,20,Paid Off
+NW-0196,Laura Walker,4457 Bradley Mission Suite 655,paul43@example.org,Residential,218000.0,34.2,-117.8,680,5.95,30,Active
+NW-0197,Brian Contreras,5219 Delacruz Terrace Apt. 382,fgreen@example.com,Residential,500000.0,34.7,-118.6,734,7.21,15,Active
+NW-0198,John Booker,227 Armstrong Lodge Apt. 500,johnsonbrittney@example.net,Residential,464000.0,34.7,-118.0,720,5.96,10,Paid Off
+NW-0199,Brian Fuller,98103 Roberta Mount,conwaybenjamin@example.net,Residential,177000.0,34.2,-118.4,752,5.92,15,Active
+NW-0200,Courtney Garcia,42369 Sharon Village,wrivera@example.org,Residential,589000.0,34.0,-117.9,589,7.69,30,Active
+NW-0201,Jennifer Williams,3762 Rachel Fields Suite 162,nparsons@example.com,Residential,693000.0,34.4,-118.0,807,5.31,20,Active
+NW-0202,Trevor Christensen,428 Jessica Junction Apt. 004,anthonywilliams@example.com,Commercial,1052000.0,34.7,-117.9,844,7.8,15,Active
+NW-0203,Jeffrey Hartman,80819 Danny Brooks Apt. 085,ufisher@example.org,Residential,1028000.0,33.9,-118.1,827,5.53,20,Active
+NW-0204,Zachary Wright,423 Tonya Passage,qfrank@example.com,Residential,147000.0,34.4,-118.7,826,5.14,20,Active
+NW-0205,John Wiggins,6315 Ethan Key Apt. 941,ronald04@example.org,Residential,209000.0,34.4,-118.2,734,5.77,20,Active
+NW-0206,Victor Brown,3595 Hensley Cape,jrichmond@example.com,Residential,668000.0,34.5,-117.7,613,7.31,15,Active
+NW-0207,Joshua Cole,341 Mcgee Lodge Apt. 023,castillojohn@example.com,Residential,667000.0,33.8,-117.7,708,4.13,20,Active
+NW-0208,Linda Garcia,561 Kevin Falls Apt. 561,robertssarah@example.org,Residential,668000.0,34.5,-118.9,739,4.48,20,Active
+NW-0209,Molly Martin,22776 Edwards Court,fday@example.net,Residential,9647000.0,34.7,-118.7,668,8.26,15,Active
+NW-0210,John Ryan,34525 Smith Lights,michael88@example.com,Commercial,699000.0,33.9,-118.8,672,4.38,20,Active
+NW-0211,Corey Fernandez,129 Jennifer Village,margaretlopez@example.org,Industrial,1097000.0,34.0,-118.0,820,6.34,15,Active
+NW-0212,Randy Dyer,0072 Anderson Plaza,abarajas@example.org,Residential,949000.0,34.8,-117.9,696,6.4,30,Active
+NW-0213,Paul Weaver,10747 Jessica Mountain,kevinmiles@example.net,Residential,745000.0,33.9,-118.7,673,5.95,30,Defaulted
+NW-0214,Gina Mcdonald,330 Rojas Estate Apt. 270,david91@example.org,Commercial,344000.0,34.6,-118.3,742,6.72,30,Active
+NW-0215,Terry Gordon,9969 Torres Viaduct,mhawkins@example.com,Residential,812000.0,34.2,-117.9,678,4.65,20,Active
+NW-0216,Monica Fields,922 Anthony Branch Apt. 877,ohoward@example.org,Residential,238000.0,34.0,-118.0,692,6.26,10,Active
+NW-0217,Bridget Watkins,654 Kyle Ford Suite 539,stephaniehuber@example.net,Residential,366000.0,34.7,-118.2,670,5.36,10,Active
+NW-0218,Matthew Evans,06101 Garcia Cape Suite 757,michaelquinn@example.net,Commercial,300000.0,34.2,-118.2,785,6.81,20,Active
+NW-0219,Taylor Wilson,2709 Ho Village Apt. 212,sarah99@example.net,Commercial,472000.0,34.3,-118.3,596,4.21,10,Defaulted
+NW-0220,Michael Mcconnell,6951 Hart Stravenue,chelseamoran@example.net,Residential,2819000.0,34.1,-118.6,752,6.35,15,Active
+NW-0221,Michael Chapman PhD,00536 Charles Creek Apt. 163,marquezcynthia@example.org,Residential,99000.0,34.4,-118.2,695,4.43,10,Defaulted
+NW-0222,Derek Gonzalez,346 Stone Spring Apt. 835,grobinson@example.org,Residential,766000.0,33.9,-118.1,760,4.89,20,Defaulted
+NW-0223,Tiffany Taylor,6595 Lewis Ridge,terrelljoseph@example.org,Commercial,122000.0,34.1,-117.8,670,4.59,20,Paid Off
+NW-0224,Melanie Morgan,90597 Saunders Bridge,fletcherleslie@example.net,Residential,303000.0,34.8,-118.1,661,4.41,15,Paid Off
+NW-0225,Maria Thomas,428 Charles Rapid Apt. 467,mark45@example.org,Residential,1057000.0,34.0,-118.0,693,7.63,30,Active
+NW-0226,Ryan Bowman,429 Shaw Course Apt. 145,paulanderson@example.com,Commercial,466000.0,34.4,-118.7,836,4.93,20,Active
+NW-0227,Jill Cardenas,080 Kim Tunnel Apt. 836,gnovak@example.com,Residential,187000.0,34.1,-118.3,637,8.14,15,Active
+NW-0228,John Miller,64376 Bell Road Apt. 255,gutierrezjoseph@example.org,Commercial,250000.0,34.6,-118.9,733,8.35,10,Active
+NW-0229,Kyle Cortez,311 Michele Mission Suite 462,joneswilliam@example.org,Residential,762000.0,33.8,-118.6,695,6.36,10,Active
+NW-0230,Robert Garcia,57379 Garcia Hollow Apt. 876,frank21@example.com,Residential,247000.0,34.8,-118.0,845,4.22,15,Active
+NW-0231,Lauren Thomas,802 Taylor Stream Apt. 175,michelle98@example.net,Residential,526000.0,34.2,-117.7,782,5.37,15,Active
+NW-0232,Brenda Harrell,8851 Hill Drive,gford@example.com,Commercial,459000.0,34.0,-118.8,620,7.49,20,Active
+NW-0233,Thomas Garcia,3045 Rosales Ranch Apt. 252,wisenicole@example.org,Commercial,263000.0,33.8,-118.4,684,5.34,10,Active
+NW-0234,James Newton,73033 Jamie Tunnel,connerdavid@example.com,Commercial,2459000.0,33.9,-117.9,772,3.94,15,Active
+NW-0235,Michael Gregory,870 Craig Fall Suite 019,owells@example.com,Residential,735000.0,34.3,-118.7,816,6.28,10,Active
+NW-0236,Samuel Martin,44310 Karen Centers Suite 905,zhamilton@example.com,Commercial,88000.0,34.1,-118.2,800,7.73,15,Paid Off
+NW-0237,Carlos Perez,1046 Benjamin Pines Suite 466,ashley86@example.org,Residential,514000.0,34.6,-118.0,647,7.48,10,Active
+NW-0238,John Weber,7048 Roberson Knolls,hillholly@example.com,Residential,261000.0,34.2,-118.1,776,4.38,30,Active
+NW-0239,Roger Wise,05992 Gary Court Apt. 112,casey08@example.net,Commercial,875000.0,34.0,-118.7,835,6.86,20,Active
+NW-0240,Casey Gonzalez,852 Tyler Tunnel,brittany85@example.net,Residential,235000.0,34.4,-118.5,718,4.6,10,Active
+NW-0241,Jennifer Howard,36790 Cody Point Apt. 188,janet65@example.net,Residential,404000.0,34.5,-117.9,728,4.59,30,Active
+NW-0242,Jackie Christensen,40128 Michael Motorway,deanlisa@example.org,Residential,663000.0,33.9,-118.2,678,7.87,10,Active
+NW-0243,Bethany Stevens,845 Abigail Throughway,ryan51@example.com,Residential,884000.0,33.9,-118.9,655,4.75,10,Active
+NW-0244,Scott Martin,1437 Walker Walks,heathercunningham@example.net,Residential,169000.0,33.7,-118.0,688,4.82,30,Active
+NW-0245,Charles Allen,21635 Meyer Mountains,richardsbrittany@example.net,Residential,339000.0,34.5,-118.9,767,3.5,10,Active
+NW-0246,Daniel Martin,37265 Terri Cove Suite 059,amartinez@example.org,Residential,303000.0,34.4,-118.0,778,7.85,10,Active
+NW-0247,Meghan Garcia,316 Jose Views Suite 262,aguilarjason@example.com,Commercial,262000.0,34.2,-118.7,733,7.46,20,Active
+NW-0248,Michael Griffin,637 Dodson Drive,hortonjessica@example.org,Commercial,1816000.0,34.6,-117.7,619,6.64,30,Active
+NW-0249,Larry Torres,0323 Brenda Hill Apt. 871,raymonddiana@example.org,Residential,612000.0,34.6,-118.5,712,7.25,30,Active
+NW-0250,Emily Carter,262 Richard Landing,christine59@example.net,Residential,161000.0,34.3,-118.5,711,4.26,15,Paid Off
+NW-0251,Robert Conrad,983 Kramer Mountains Suite 512,terriford@example.com,Residential,922000.0,34.7,-118.8,663,5.79,10,Active
+NW-0252,Jordan Kerr,63248 Michelle Green Apt. 379,alexander82@example.org,Residential,2416000.0,33.9,-118.6,821,5.26,20,Active
+NW-0253,Jennifer Jackson,6841 Benjamin Rue,starkdonna@example.org,Residential,1011000.0,33.8,-117.8,695,3.97,10,Active
+NW-0254,Richard Wilson,47143 Kim Manors Apt. 151,justincook@example.com,Commercial,131000.0,34.0,-117.7,688,5.93,10,Active
+NW-0255,Melissa White,4721 James Prairie Apt. 094,amartin@example.net,Residential,300000.0,33.8,-118.5,800,8.1,15,Active
+NW-0256,Bryce Melton,9998 Cook Coves,williamsjessica@example.org,Residential,1219000.0,34.3,-118.4,620,3.7,10,Active
+NW-0257,Zachary Torres,2583 Claire Plaza Suite 261,jessicafrye@example.net,Residential,251000.0,34.7,-118.0,726,4.96,20,Paid Off
+NW-0258,Alyssa Pierce,286 Morrow Stream Apt. 420,kellythompson@example.org,Residential,631000.0,33.7,-117.8,691,4.54,20,Active
+NW-0259,Denise Olson MD,1062 Robertson Landing Suite 673,stefanie93@example.com,Industrial,822000.0,33.8,-118.2,682,4.69,15,Active
+NW-0260,Rodney Salinas,2174 Lawrence Loaf,jeremy45@example.net,Commercial,211000.0,34.2,-118.4,625,8.04,10,Active
+NW-0261,Donald Brown,43168 Gabriela Island,kimgarcia@example.net,Residential,422000.0,34.7,-118.4,774,5.84,20,Active
+NW-0262,Tanner Oliver,36191 Juarez Port,kyle16@example.net,Commercial,33000.0,34.0,-118.0,619,5.83,10,Active
+NW-0263,Lindsay Cruz,61149 Henderson Forks,tina53@example.net,Residential,195000.0,34.3,-118.9,768,7.3,10,Active
+NW-0264,Michael Johnson,92104 Russell Burg,medinacharles@example.com,Commercial,361000.0,33.7,-118.1,743,4.27,10,Defaulted
+NW-0265,Autumn Johnson,815 Lisa Falls Apt. 867,astone@example.org,Commercial,163000.0,33.9,-118.5,603,5.94,15,Active
+NW-0266,Gloria Barr,769 Hill Corners Apt. 696,solischristopher@example.com,Residential,1633000.0,34.8,-117.9,603,5.65,10,Active
+NW-0267,Robert Hamilton,3101 Jacob Ports Suite 403,milesmichael@example.com,Residential,141000.0,34.8,-118.8,583,6.48,20,Paid Off
+NW-0268,Robin Knight,7717 Sullivan Brooks,ronald03@example.org,Residential,311000.0,33.7,-118.2,760,8.5,10,Active
+NW-0269,Joseph Miller,943 Morales Inlet Apt. 600,wjackson@example.org,Residential,491000.0,34.7,-118.3,827,7.35,20,Paid Off
+NW-0270,Shawn Camacho,23186 Lopez Falls,slin@example.net,Commercial,1401000.0,34.4,-118.1,695,5.49,10,Active
+NW-0271,Joshua Hernandez,6375 Timothy Skyway,elizabeth19@example.net,Residential,140000.0,34.7,-118.9,648,7.64,20,Paid Off
+NW-0272,Sheri Allen,17416 Danny Drive,jeffrey44@example.com,Residential,1122000.0,34.2,-118.2,833,4.35,20,Active
+NW-0273,Justin Smith,643 Samuel Key,wbaker@example.org,Commercial,446000.0,34.3,-118.2,760,3.65,10,Defaulted
+NW-0274,Brian Grant,0285 Barton Mission Suite 422,lawrence40@example.com,Industrial,202000.0,34.2,-118.2,748,4.52,10,Paid Off
+NW-0275,Jennifer Barker,6164 Samantha View Suite 279,dianesmith@example.com,Residential,640000.0,34.4,-118.2,828,5.2,20,Active
+NW-0276,Renee Frost,146 Mendez Park Apt. 905,cgreer@example.org,Residential,519000.0,33.9,-118.1,767,6.05,30,Paid Off
+NW-0277,Angela Young,700 Taylor Fort Suite 918,frankaguilar@example.net,Residential,274000.0,33.7,-117.9,633,6.58,15,Active
+NW-0278,Joshua Bell,9362 Wang Place Suite 185,buchananmatthew@example.org,Residential,468000.0,34.0,-118.6,717,8.05,30,Active
+NW-0279,Robin Perkins,5592 Pamela Crest,diane36@example.org,Industrial,325000.0,34.5,-117.9,747,6.05,30,Active
+NW-0280,William Valdez,6233 Perez Greens,yateslaurie@example.org,Residential,484000.0,33.9,-118.3,682,6.01,10,Active
+NW-0281,Corey Shaffer,312 Joy Estates,frederickhenson@example.com,Residential,751000.0,34.4,-118.8,664,3.75,15,Active
+NW-0282,Ronald Garcia,0613 David Stravenue Apt. 502,vaughnstacy@example.net,Residential,1574000.0,34.8,-118.9,791,3.67,30,Active
+NW-0283,Maria Decker,9029 Wendy Run,jeffrey40@example.com,Residential,164000.0,33.8,-118.5,582,6.26,10,Active
+NW-0284,Belinda Harris,82594 Rachel Mills Suite 630,zhawkins@example.net,Commercial,2437000.0,34.4,-117.9,758,5.69,30,Defaulted
+NW-0285,Dr. Jose Espinoza DVM,356 Wright Cape,melvincastillo@example.org,Commercial,93000.0,34.2,-118.0,617,7.7,30,Defaulted
+NW-0286,Gary Schneider,571 Curtis Highway Suite 921,charlesrobertson@example.org,Residential,392000.0,34.7,-117.9,818,4.3,10,Active
+NW-0287,Paul Ortega,967 Flowers Plaza Apt. 825,valerie14@example.com,Residential,708000.0,33.9,-118.3,748,3.62,10,Active
+NW-0288,Bethany Simon,17641 Morris Inlet,leetheresa@example.org,Residential,554000.0,34.5,-118.4,609,5.75,10,Active
+NW-0289,Sarah Hernandez,551 Joseph Lakes Suite 537,amywilliams@example.com,Industrial,269000.0,34.6,-118.8,769,4.69,15,Active
+NW-0290,Heidi Schroeder,934 Edward Trace Apt. 464,duanemendoza@example.net,Commercial,375000.0,34.7,-118.5,604,3.75,30,Active
+NW-0291,Theresa Moore,75686 Fitzgerald Village Suite 201,diane15@example.com,Residential,298000.0,34.5,-118.4,691,7.12,10,Active
+NW-0292,Allison Villanueva,183 Gregg Rue Suite 635,linda00@example.net,Commercial,276000.0,34.2,-118.8,785,4.06,20,Active
+NW-0293,Daniel Carter,103 Mark Union Apt. 839,anthony56@example.net,Commercial,873000.0,34.4,-118.7,764,6.54,30,Paid Off
+NW-0294,Kaitlyn Frazier,8952 Grant Roads,scottmichael@example.net,Residential,589000.0,34.7,-118.2,626,4.91,20,Active
+NW-0295,Peggy Lee,43321 Charles Court Apt. 452,tammyrowland@example.com,Industrial,254000.0,34.3,-118.0,807,4.37,15,Active
+NW-0296,Sherry Boyer,34518 Terrence Turnpike,angela33@example.org,Residential,909000.0,33.7,-117.7,618,5.4,10,Active
+NW-0297,Tara Dudley,39500 Nelson Knoll,valerievargas@example.com,Residential,566000.0,34.7,-117.7,595,7.51,20,Active
+NW-0298,Gregory Browning,23812 Brittany Well,stephanie13@example.net,Residential,848000.0,34.5,-118.1,601,5.46,15,Active
+NW-0299,Christy Oliver,90229 Carroll Lodge Apt. 380,cooperterri@example.com,Residential,732000.0,34.4,-118.4,792,7.25,10,Active
+NW-0300,Lauren Davis,278 Mcdonald Stream Suite 339,tricia35@example.org,Residential,228000.0,33.9,-118.1,728,4.13,20,Active
+NW-0301,Tracy Lee,797 Seth Stravenue,jeremybolton@example.org,Commercial,283000.0,34.4,-117.9,820,7.36,20,Active
+NW-0302,Faith Houston,6292 Le Loop,paul74@example.net,Residential,804000.0,34.1,-118.8,638,4.68,15,Paid Off
+NW-0303,Jonathan Rivera,607 Seth Locks,dtaylor@example.org,Commercial,721000.0,34.4,-118.4,781,6.89,10,Paid Off
+NW-0304,Joshua Lopez,05777 Ronald Island Suite 978,phillipsmark@example.com,Residential,435000.0,33.8,-117.9,611,6.33,10,Active
+NW-0305,Scott Dominguez,3274 Caroline Ridges Apt. 683,wanda99@example.net,Residential,486000.0,34.4,-118.5,741,8.15,20,Active
+NW-0306,Amber Lee,6856 Maria Mission Suite 885,thorntongeorge@example.com,Residential,1230000.0,34.8,-118.2,834,5.44,20,Active
+NW-0307,Megan Bell,033 Loretta Prairie Apt. 297,jackiesmith@example.org,Residential,276000.0,33.8,-118.2,833,3.83,20,Active
+NW-0308,Dr. Jill Collier MD,3716 Molina Skyway Apt. 872,pturner@example.net,Commercial,685000.0,34.8,-118.7,588,3.6,10,Active
+NW-0309,Amy Estrada,3832 Skinner Way Apt. 559,shawjesse@example.org,Residential,376000.0,34.1,-118.5,718,7.63,15,Active
+NW-0310,Jason Allen,0729 Samantha Crossroad Apt. 745,beverlydodson@example.net,Residential,372000.0,34.7,-118.5,589,6.12,15,Active
+NW-0311,Stephen Hurst,57177 Caitlyn Ranch Apt. 628,andrewthomas@example.com,Residential,1066000.0,34.6,-118.9,793,7.38,10,Active
+NW-0312,Kim Becker,12158 Heather Hollow,karen65@example.org,Commercial,856000.0,34.3,-118.9,627,4.67,30,Active
+NW-0313,Jasmine Bailey,715 Anthony Unions Apt. 367,robert60@example.org,Industrial,848000.0,34.5,-117.9,690,5.23,15,Paid Off
+NW-0314,Willie Wheeler,5682 Farmer Lake Apt. 611,xhernandez@example.com,Commercial,1257000.0,34.7,-118.6,732,3.65,20,Paid Off
+NW-0315,Marissa Sanders,0541 Todd Port Suite 882,fjohnson@example.org,Residential,450000.0,34.1,-118.3,702,8.31,30,Active
+NW-0316,Victoria Jackson,825 Thomas Knoll Suite 259,wwilliams@example.net,Residential,763000.0,34.1,-118.6,681,6.84,30,Active
+NW-0317,Jill Smith,21351 Carla Unions Suite 917,kelsey11@example.net,Residential,345000.0,34.4,-117.7,820,8.17,15,Paid Off
+NW-0318,Christine Owens,93374 Dorothy Skyway Apt. 603,reneewilliams@example.com,Residential,573000.0,34.6,-118.6,770,4.83,30,Active
+NW-0319,Sydney Phillips,04454 Alejandro Mountain Apt. 119,lgregory@example.net,Residential,399000.0,34.5,-118.4,796,6.56,30,Defaulted
+NW-0320,Marie Garza,28602 Peterson Fields Apt. 625,hoovernichole@example.net,Residential,478000.0,34.6,-117.8,630,6.89,15,Active
+NW-0321,Sara Benson,43335 Erik Manors,kathleen43@example.com,Residential,712000.0,34.2,-117.9,660,5.09,15,Defaulted
+NW-0322,Martha West,041 Bryant Path Suite 956,roberthayes@example.org,Residential,230000.0,34.6,-118.7,667,7.74,30,Active
+NW-0323,Alex Perkins,6857 Crystal Hills Suite 983,jeremy19@example.org,Commercial,2359000.0,33.8,-117.9,773,8.24,20,Paid Off
+NW-0324,Eric Giles,1955 Debra Roads,riveraharold@example.net,Residential,198000.0,34.3,-118.4,683,7.92,10,Paid Off
+NW-0325,Scott Garcia,6377 Kimberly Common Suite 308,karen91@example.org,Residential,167000.0,33.7,-118.3,675,7.2,30,Active
+NW-0326,Eddie Allen,1399 Kenneth Corners Suite 677,andersonjoshua@example.com,Commercial,1117000.0,34.1,-118.8,777,4.89,30,Active
+NW-0327,Timothy Rice,5821 Richard Mount Apt. 857,jesuswest@example.com,Residential,833000.0,34.1,-118.8,580,4.91,20,Paid Off
+NW-0328,Allison Hurst,591 Tracie Underpass,tony40@example.com,Commercial,729000.0,34.1,-118.0,746,8.32,30,Active
+NW-0329,Nicole Gill,5027 Anderson Ville Suite 733,dunlapjamie@example.com,Residential,731000.0,34.5,-118.3,705,3.55,30,Paid Off
+NW-0330,Brendan Lindsey,2563 Thomas Course,davidlin@example.net,Residential,438000.0,34.1,-118.4,660,7.08,10,Active
+NW-0331,Sean Price,30105 Natasha Summit Apt. 991,debralawrence@example.net,Commercial,216000.0,34.2,-118.0,830,7.03,10,Active
+NW-0332,John Carter,9929 Russo Ridges,lroberts@example.com,Commercial,470000.0,34.0,-118.0,748,6.61,10,Active
+NW-0333,Ashley Lambert,599 Lisa Courts,cestes@example.net,Commercial,257000.0,34.1,-118.7,652,8.45,15,Active
+NW-0334,Victoria Miller DDS,766 Fischer Centers Apt. 227,danielpoole@example.org,Residential,965000.0,33.9,-118.2,720,5.06,15,Defaulted
+NW-0335,John Ryan,41213 Cynthia Prairie Suite 109,fhoover@example.com,Residential,393000.0,33.8,-118.8,649,5.2,10,Active
+NW-0336,Joshua Curtis,34648 Hill Locks Apt. 095,smathis@example.com,Residential,229000.0,34.4,-118.0,841,3.89,10,Active
+NW-0337,William White,650 Doris Mountains,xgonzales@example.net,Residential,342000.0,34.4,-118.1,824,5.71,15,Active
+NW-0338,Kenneth Baker,78822 Sanchez Parkways,vlopez@example.net,Industrial,616000.0,34.4,-117.7,582,4.81,20,Active
+NW-0339,Jacqueline Grant MD,9991 Maddox Flats,dhill@example.net,Residential,282000.0,34.2,-118.9,642,5.22,30,Paid Off
+NW-0340,Allison Nunez,63349 Stephanie Center Suite 007,alexander24@example.org,Industrial,229000.0,34.1,-118.9,628,7.67,30,Paid Off
+NW-0341,Sandra Sanchez,3752 Cantu Forges,ganderson@example.net,Residential,538000.0,34.6,-118.6,655,8.18,10,Active
+NW-0342,James Hernandez,918 Taylor Walk,qmedina@example.net,Residential,538000.0,34.3,-118.6,754,4.43,20,Defaulted
+NW-0343,Mary Brown,031 Denise Grove Suite 246,ystewart@example.org,Residential,295000.0,34.2,-118.6,688,5.36,15,Defaulted
+NW-0344,Cassie Davis,2019 Thompson Parkway,owilliams@example.net,Commercial,304000.0,33.7,-117.8,762,8.14,10,Active
+NW-0345,Ruth Murphy,50554 Helen Passage,ghunter@example.com,Commercial,533000.0,34.1,-118.6,771,3.81,20,Paid Off
+NW-0346,Timothy Wood,245 Matthew Track Apt. 475,jonesbrittany@example.com,Commercial,139000.0,34.1,-118.6,644,3.96,20,Active
+NW-0347,William Proctor,4400 Craig Island Apt. 165,robert02@example.com,Commercial,143000.0,34.1,-118.0,679,4.31,20,Active
+NW-0348,Charles Taylor,44113 Whitaker Well,michaelking@example.org,Commercial,249000.0,34.3,-118.4,611,6.48,15,Paid Off
+NW-0349,John Roman,309 Mccullough Mountain,tbradshaw@example.org,Commercial,373000.0,34.3,-117.9,707,4.25,15,Active
+NW-0350,Jon Morrow,5330 Silva Crescent,xsmith@example.com,Residential,567000.0,34.4,-118.9,622,8.34,30,Defaulted
+NW-0351,Christopher Shannon,565 Jessica Hills Apt. 235,hernandezcarrie@example.net,Residential,1440000.0,34.5,-118.3,657,5.73,30,Paid Off
+NW-0352,Lance Davis,10107 Haley Crossroad Apt. 891,ellenjohnson@example.com,Residential,879000.0,34.6,-118.9,849,6.01,20,Active
+NW-0353,Laura Chaney,7192 Leslie Spring Suite 217,steve26@example.org,Industrial,389000.0,34.5,-118.9,741,4.73,20,Paid Off
+NW-0354,Pamela Lopez,8400 Paul Junction,brandon87@example.com,Industrial,436000.0,34.8,-117.8,768,5.85,15,Active
+NW-0355,Madeline Page,412 Zachary Landing,georgesanchez@example.org,Residential,198000.0,33.7,-118.8,826,6.81,30,Active
+NW-0356,Jermaine Flores,2622 Jesse Key,alexislevine@example.net,Commercial,436000.0,33.9,-118.3,795,7.26,20,Active
+NW-0357,Ebony Martinez,98476 Jackson Crossroad,stephen11@example.com,Industrial,351000.0,33.7,-118.4,747,7.27,30,Paid Off
+NW-0358,Joanna Lozano,7838 Leslie Row Suite 804,dawnbrown@example.net,Residential,573000.0,34.4,-118.5,772,6.39,30,Active
+NW-0359,Regina Rios,5040 Ritter Plaza,amandaparker@example.net,Residential,228000.0,34.7,-117.8,592,8.02,20,Active
+NW-0360,Amy Banks,9237 Jones Path,michaelabbott@example.org,Industrial,670000.0,34.0,-118.9,819,7.59,15,Active
+NW-0361,Sierra Neal,210 Laurie Cove Apt. 568,hfry@example.net,Residential,1508000.0,34.7,-118.1,726,7.29,20,Active
+NW-0362,Gary Ferguson,676 Sharon Light,davisdavid@example.org,Commercial,406000.0,33.8,-117.7,783,3.78,20,Active
+NW-0363,Brian Lopez,6299 Norman Mills Apt. 707,mgarcia@example.org,Residential,610000.0,34.7,-118.2,659,3.53,30,Active
+NW-0364,Steven Stevens,2855 Jackson Neck Apt. 567,cheyenne63@example.net,Industrial,768000.0,34.1,-117.7,622,4.56,20,Active
+NW-0365,Aaron Hunter,39506 Glenn Corner,lee28@example.net,Industrial,321000.0,33.8,-118.9,668,6.82,15,Active
+NW-0366,Jason Morgan,59994 Larry View,ariaseric@example.org,Industrial,529000.0,34.2,-118.4,727,5.56,20,Defaulted
+NW-0367,Anthony Weaver,594 Paul Brook Apt. 448,sperry@example.com,Residential,447000.0,34.0,-118.6,674,5.51,15,Active
+NW-0368,Chad Stevenson,33127 Mark Throughway Apt. 804,tayloreric@example.org,Commercial,478000.0,34.0,-118.0,730,7.92,15,Active
+NW-0369,Jody Shepherd,10706 Christina Forge,briana04@example.com,Commercial,238000.0,34.0,-117.7,581,7.98,30,Paid Off
+NW-0370,Mrs. Amanda Anderson,118 Jack Plaza Suite 907,robert49@example.org,Residential,451000.0,34.6,-118.6,601,8.05,10,Active
+NW-0371,Jason Long,4041 Robert Way Suite 129,zstein@example.com,Commercial,659000.0,34.3,-118.1,586,5.07,10,Paid Off
+NW-0372,Elizabeth Waters,1973 Reed Fall Apt. 984,micheleclark@example.org,Residential,1413000.0,34.0,-118.7,785,6.96,30,Active
+NW-0373,Vanessa Howard,1253 Lisa Mountain,hatfieldryan@example.org,Residential,953000.0,34.4,-118.2,693,4.86,20,Defaulted
+NW-0374,Jamie Payne DVM,8007 Oconnor Forges,juliemills@example.net,Residential,2477000.0,34.5,-118.3,662,4.45,30,Active
+NW-0375,Felicia Huber,21879 Shawn Plaza Suite 553,oortega@example.org,Residential,239000.0,34.0,-117.7,758,4.42,15,Active
+NW-0376,Jessica Bray,2329 Shawn Meadows,bautistadouglas@example.net,Residential,889000.0,34.2,-118.2,789,5.21,10,Active
+NW-0377,Randy Everett,3036 Ortiz Union,chad61@example.net,Commercial,512000.0,33.8,-118.5,703,5.65,30,Defaulted
+NW-0378,Andrew Steele,97483 Peterson Squares Suite 361,annette35@example.org,Residential,2551000.0,33.9,-118.8,692,7.65,20,Active
+NW-0379,Joseph Pacheco,38833 Gentry Walks Apt. 114,jacquelinewhite@example.org,Commercial,232000.0,34.4,-118.8,591,4.1,30,Active
+NW-0380,Timothy Mccarthy,5605 Dennis Ridges,josephjesse@example.com,Residential,226000.0,33.9,-118.7,705,7.17,10,Defaulted
+NW-0381,James Webb,36802 Bill Wall,tpierce@example.org,Residential,274000.0,34.3,-118.6,632,6.16,30,Defaulted
+NW-0382,Maria Collins,2036 Lopez Inlet,facosta@example.net,Residential,81000.0,34.5,-117.8,719,4.94,30,Active
+NW-0383,Joshua Lang,86774 Morgan Isle Suite 724,anthonymeyer@example.org,Commercial,291000.0,33.8,-118.2,676,5.96,10,Defaulted
+NW-0384,Courtney Lane,4140 Erika Shoal,njennings@example.net,Residential,241000.0,34.3,-118.3,584,5.0,15,Defaulted
+NW-0385,Debbie Chen,238 Johnathan Mount,michelehobbs@example.com,Commercial,499000.0,34.0,-118.8,636,6.48,15,Active
+NW-0386,Franklin Ramirez,380 Willis Burgs,brandon10@example.com,Commercial,582000.0,34.8,-117.8,648,5.67,10,Active
+NW-0387,Thomas Page,6389 Rachel Ways Suite 903,wramirez@example.net,Commercial,1985000.0,34.2,-118.0,697,4.32,30,Active
+NW-0388,Samantha Wagner,41410 Denise Alley Suite 153,travisolson@example.net,Residential,946000.0,34.6,-118.9,638,4.08,10,Active
+NW-0389,Caitlyn Brooks,13996 Hogan Extensions Suite 200,charris@example.net,Residential,279000.0,34.3,-118.0,612,6.23,15,Active
+NW-0390,Deanna Thornton,0255 Caleb Circles Apt. 222,thomasjames@example.org,Commercial,216000.0,33.7,-118.2,629,8.01,20,Active
+NW-0391,Angela Greer,7991 Saunders Forges,averyjordan@example.com,Residential,656000.0,34.4,-118.8,598,5.22,30,Active
+NW-0392,Troy Moore,671 Miller Passage Apt. 337,ariggs@example.net,Commercial,154000.0,34.7,-118.4,793,7.17,15,Active
+NW-0393,Devin Torres,2944 Garner Terrace,iclark@example.org,Residential,1915000.0,34.4,-118.3,776,6.79,30,Active
+NW-0394,Antonio Dickerson,25185 Tiffany Way Suite 845,peternorton@example.net,Industrial,1137000.0,34.6,-118.7,626,8.16,10,Defaulted
+NW-0395,Steven Stephenson,957 Lee Stream,ogalvan@example.com,Commercial,304000.0,34.7,-117.7,746,7.6,20,Paid Off
+NW-0396,Robert Allen,53128 Travis Passage Apt. 910,swhitaker@example.com,Industrial,112000.0,34.0,-117.8,720,6.33,10,Active
+NW-0397,Richard Bennett,598 Lee Harbors Apt. 420,jorge72@example.net,Residential,1307000.0,33.9,-118.1,663,6.79,20,Paid Off
+NW-0398,Kathleen Moreno,50319 Thompson Mission,dmiller@example.org,Commercial,404000.0,34.4,-118.3,761,7.99,30,Active
+NW-0399,Alejandra Noble,0027 David Track,inorris@example.com,Residential,1191000.0,34.2,-118.4,658,5.5,30,Active
+NW-0400,Louis Navarro,4796 Hansen Cove,nicole12@example.net,Residential,124000.0,34.6,-118.1,794,5.13,10,Active
+NW-0401,Heidi Franklin,878 Norman Dam,jenniferpowers@example.net,Commercial,274000.0,34.7,-118.2,593,3.55,20,Active
+NW-0402,Michelle Wright,522 Ryan Crossroad Apt. 479,christopher88@example.com,Commercial,444000.0,34.1,-118.9,794,7.63,20,Defaulted
+NW-0403,Kristy Johnston,05838 Anthony Harbors,timothymunoz@example.net,Industrial,459000.0,34.0,-118.3,707,7.5,30,Active
+NW-0404,Stephanie Marquez,2384 Kelly Islands Apt. 511,thomas02@example.net,Commercial,309000.0,34.6,-117.9,827,4.02,10,Active
+NW-0405,Jason Davis,2690 Charles Cliff,lespinoza@example.org,Residential,728000.0,34.0,-118.4,608,6.38,20,Active
+NW-0406,Paula Hall,71508 Chapman Meadow Suite 879,nina24@example.com,Residential,188000.0,34.6,-118.9,781,5.82,30,Active
+NW-0407,Kristie Cannon,5374 Robin Parkways Suite 603,guzmanlarry@example.org,Commercial,395000.0,34.2,-117.9,636,4.09,15,Active
+NW-0408,Jessica Pitts,6577 Amanda Villages,paul23@example.net,Residential,487000.0,34.4,-118.7,797,8.4,10,Active
+NW-0409,Sara Ellis,7354 Fields Passage Apt. 894,jon54@example.net,Residential,668000.0,33.8,-118.6,641,4.57,15,Active
+NW-0410,Kevin Dickerson,572 Coleman Divide,michaelberg@example.org,Residential,782000.0,34.4,-118.7,736,3.84,10,Defaulted
+NW-0411,Joshua Coleman,10840 Mark Creek Suite 821,richardschristopher@example.org,Residential,180000.0,34.2,-118.5,781,6.47,30,Paid Off
+NW-0412,Nicholas Dougherty,067 Kim Stravenue Apt. 579,ebony22@example.net,Residential,130000.0,34.3,-118.0,596,7.19,20,Active
+NW-0413,Gary Kane,4415 Hahn Vista Apt. 785,tiffanysmith@example.org,Residential,1230000.0,33.9,-118.3,585,3.66,20,Paid Off
+NW-0414,Adam Rodriguez,770 Parks Lock,yjones@example.com,Residential,577000.0,34.5,-118.7,637,6.79,20,Active
+NW-0415,Nicole Weeks,01205 Latasha Trail Suite 449,jacksonmicheal@example.net,Residential,243000.0,34.6,-117.8,748,6.16,10,Active
+NW-0416,Kathryn Kelly,15002 Harris Fields Suite 249,jennifer10@example.com,Industrial,1530000.0,33.9,-117.8,661,4.02,30,Active
+NW-0417,Diana Jones,65001 Brown Via Suite 220,philip56@example.com,Residential,485000.0,33.8,-117.8,798,4.36,15,Active
+NW-0418,Ronald Huber,577 Claire Estate Suite 361,grahamemily@example.org,Residential,1136000.0,33.7,-118.6,756,6.34,30,Paid Off
+NW-0419,Anthony Houston,55335 Troy Spur,gail30@example.org,Commercial,467000.0,34.4,-118.4,783,4.98,15,Active
+NW-0420,Mark Arnold,19628 Thompson Cliffs,bwilson@example.org,Residential,2300000.0,34.4,-117.7,650,8.19,10,Active
+NW-0421,Benjamin Richards,6700 Amy Rapids Suite 346,mjohnson@example.net,Industrial,1802000.0,34.3,-117.9,845,7.59,10,Active
+NW-0422,Andrew Mendoza,317 Dawn Corners Apt. 579,ffrye@example.net,Commercial,363000.0,34.0,-118.9,677,8.42,15,Active
+NW-0423,Jeanne Kent,563 Christopher Lodge Suite 840,klove@example.org,Residential,962000.0,34.1,-118.9,787,4.8,15,Paid Off
+NW-0424,Lori Hoffman,6726 Brock Walk Suite 059,richardparks@example.org,Residential,741000.0,34.4,-118.3,581,8.35,15,Active
+NW-0425,Wanda Sosa,955 Hughes Mills Apt. 996,ggreen@example.org,Commercial,1322000.0,34.2,-117.8,703,5.66,30,Active
+NW-0426,Andrew Richardson,5699 Kevin Forest Suite 559,jillmclean@example.org,Industrial,204000.0,34.8,-118.2,653,5.24,15,Active
+NW-0427,Jason Miller,76560 Jennifer Extensions Suite 482,vickihart@example.net,Residential,766000.0,33.9,-118.3,745,3.75,10,Active
+NW-0428,Phyllis Wilson,439 Ryan Parks Suite 045,ymiller@example.com,Commercial,1032000.0,34.5,-118.8,601,3.76,10,Active
+NW-0429,Paul Luna,596 Anna Loaf Suite 703,melissacarter@example.com,Residential,108000.0,34.1,-118.1,733,6.96,20,Active
+NW-0430,Melissa Jackson,7771 Jason Point,alexanderroberts@example.org,Industrial,172000.0,34.2,-117.9,798,5.79,15,Active
+NW-0431,Patricia Mitchell,477 Alan Islands,larry21@example.net,Residential,87000.0,34.5,-118.5,736,4.63,30,Active
+NW-0432,Jennifer Wall,585 Le Junction Apt. 527,bcarrillo@example.org,Industrial,357000.0,34.5,-117.9,809,6.57,30,Defaulted
+NW-0433,Taylor Hall,98230 Clay Ridge Suite 550,preston13@example.org,Commercial,785000.0,34.8,-117.7,599,4.76,30,Defaulted
+NW-0434,David Martinez,13869 Martinez Groves Suite 496,cory02@example.net,Commercial,1472000.0,33.8,-118.7,620,6.39,20,Active
+NW-0435,Zachary Lane,70507 Ruth Prairie Apt. 582,zlawson@example.com,Residential,469000.0,33.8,-118.3,727,5.3,10,Active
+NW-0436,Devon Adkins,00962 James Forks,chelsea73@example.org,Residential,1628000.0,34.5,-118.6,687,7.62,30,Active
+NW-0437,Judith Coleman,8592 Edward Shoals Apt. 152,ywhitney@example.org,Residential,147000.0,34.3,-117.9,663,7.6,10,Defaulted
+NW-0438,Scott Vaughan,96631 Anthony Ways,hernandezchristopher@example.com,Residential,113000.0,34.0,-118.2,713,5.89,20,Active
+NW-0439,Robert Carrillo,65387 Michael Rapid Suite 284,ljones@example.net,Residential,423000.0,33.8,-118.1,786,5.25,15,Active
+NW-0440,Jonathan Contreras,2077 Gutierrez Dale,sylvia33@example.net,Commercial,602000.0,33.8,-117.9,845,5.31,15,Active
+NW-0441,Anthony Henry,26504 Wood Mission Apt. 256,melissagilmore@example.org,Residential,431000.0,34.7,-118.4,652,7.53,15,Active
+NW-0442,William Chapman,118 Mcdaniel Branch,tsmith@example.org,Residential,85000.0,33.9,-117.8,627,5.14,30,Active
+NW-0443,Diana Mendez,389 Lori Ford,jack34@example.net,Industrial,412000.0,34.1,-118.3,812,4.55,15,Active
+NW-0444,Steven Briggs,160 Hall Harbor,kelseyjones@example.net,Commercial,156000.0,33.9,-118.7,679,3.92,30,Active
+NW-0445,Matthew Duncan,881 William Forest Suite 938,jameselliott@example.net,Industrial,756000.0,34.1,-118.0,638,5.83,20,Active
+NW-0446,Kristy Hart,9917 Jessica Radial,jacksims@example.org,Industrial,593000.0,33.8,-117.9,837,5.91,20,Active
+NW-0447,Kevin Holmes,8719 Melissa Run,buckkristy@example.org,Residential,209000.0,34.3,-118.5,644,7.7,30,Active
+NW-0448,Robert Cole,0121 Matthew Isle Apt. 497,dawnclark@example.org,Residential,293000.0,33.8,-117.8,662,4.61,10,Active
+NW-0449,Angela Mccarthy,0476 Dawson Locks Apt. 932,otorres@example.net,Commercial,190000.0,34.6,-117.8,733,5.4,15,Active
+NW-0450,Christine Martin,6349 Morris Loaf,lindseygreen@example.net,Commercial,421000.0,34.0,-118.6,845,7.54,15,Active
+NW-0451,Donald Parker,98455 Fry Parkways Suite 170,hnovak@example.com,Residential,950000.0,34.3,-117.7,658,7.62,15,Active
+NW-0452,Bruce Villa,15672 Diana Cove,juliaturner@example.org,Commercial,201000.0,34.7,-118.8,729,5.42,30,Defaulted
+NW-0453,Matthew Williams,8053 Mallory Trafficway,isaac26@example.com,Residential,662000.0,34.4,-118.7,627,5.8,20,Active
+NW-0454,Tina Reid,597 Evans Pass,kyoung@example.org,Residential,289000.0,34.3,-118.7,827,5.02,15,Active
+NW-0455,Gina Cooper,3745 Rodriguez Dale,lameric@example.org,Residential,235000.0,34.1,-117.8,677,8.16,20,Active
+NW-0456,Elizabeth Wallace,2551 Brown Forks Suite 982,daniel93@example.org,Residential,406000.0,34.1,-118.1,604,4.09,15,Active
+NW-0457,Michael Lindsey,600 Kevin Cliffs,dwilcox@example.net,Residential,193000.0,34.4,-118.8,647,8.17,15,Active
+NW-0458,Richard Chaney,31841 Teresa Throughway Apt. 362,oleonard@example.net,Residential,284000.0,34.8,-118.4,586,6.92,30,Active
+NW-0459,Melissa Franco,286 Anderson Club Suite 803,fcasey@example.net,Commercial,170000.0,34.4,-118.2,716,6.16,10,Active
+NW-0460,Gary Case,7876 Donna Key Suite 595,ralphmullen@example.com,Residential,2130000.0,34.3,-118.8,743,3.66,30,Defaulted
+NW-0461,Daniel Smith,6450 Ian Branch,ujones@example.org,Residential,455000.0,34.5,-117.8,662,5.88,15,Active
+NW-0462,Amanda Morton,907 Rodgers Hills,robin56@example.org,Commercial,253000.0,34.2,-117.9,717,5.54,15,Defaulted
+NW-0463,Angela Davis,824 Mason Point,mcmahonholly@example.net,Industrial,525000.0,33.8,-118.3,652,4.31,10,Paid Off
+NW-0464,Diane Moore,45538 Fleming Springs Apt. 926,steven73@example.org,Commercial,404000.0,34.3,-117.7,816,6.78,20,Active
+NW-0465,William Edwards,0255 Martin Locks Suite 004,lrocha@example.org,Commercial,371000.0,34.8,-118.4,625,8.36,20,Paid Off
+NW-0466,Danielle Nelson,95894 Paul Forks,brownpenny@example.org,Commercial,723000.0,33.9,-117.7,685,6.31,15,Active
+NW-0467,Dennis Kirby,77572 Michael Parks Suite 356,timothy77@example.net,Residential,811000.0,34.5,-118.1,841,7.07,20,Paid Off
+NW-0468,Brandon Moore,960 Mary Springs,craig19@example.com,Residential,289000.0,33.9,-118.1,755,3.84,15,Active
+NW-0469,Jon Hahn MD,809 Carmen Knoll,hwood@example.org,Residential,279000.0,34.3,-118.7,745,5.59,10,Active
+NW-0470,Eugene Rivera,182 Thomas Vista Apt. 377,kristin34@example.com,Residential,355000.0,33.8,-117.8,724,4.08,10,Active
+NW-0471,Roy Russell,828 Emily Track Suite 010,tvasquez@example.net,Residential,70000.0,34.2,-118.4,633,6.56,15,Active
+NW-0472,Alicia Garcia,323 Todd Glens,cindy64@example.net,Commercial,132000.0,34.5,-118.7,757,8.19,10,Active
+NW-0473,Pamela Morgan,153 Wong Square Apt. 217,tiffanyhall@example.com,Residential,1320000.0,34.1,-118.9,823,6.81,30,Active
+NW-0474,Chris Robertson,3032 Amber Rapid,bonillakathy@example.org,Residential,1649000.0,34.4,-118.2,706,3.88,30,Active
+NW-0475,Nicholas Vazquez,1883 Hardin Springs,abbottkatherine@example.net,Residential,362000.0,34.6,-118.3,711,5.27,10,Active
+NW-0476,Barbara Estrada,8313 Jade Ville,zwong@example.net,Commercial,702000.0,34.7,-118.0,672,6.25,15,Active
+NW-0477,Travis Lane,1847 Jason Lane,lori84@example.net,Residential,568000.0,34.0,-117.8,652,5.52,15,Active
+NW-0478,Jessica Simpson,4197 Browning Circles,kevin29@example.com,Commercial,5194000.0,34.1,-118.8,827,7.67,10,Paid Off
+NW-0479,Krystal Hall,520 Michele Valley Suite 791,debbie00@example.org,Residential,1083000.0,33.9,-118.0,622,7.57,20,Defaulted
+NW-0480,Hannah Berg,6205 Rodriguez Village,jamesbrown@example.net,Residential,399000.0,34.8,-118.7,620,6.56,30,Paid Off
+NW-0481,Janice Brown,3483 Bradley Curve,wayne51@example.org,Residential,206000.0,34.7,-117.8,749,5.37,20,Active
+NW-0482,Michael Thornton,79484 Paige Oval Apt. 127,anneharris@example.org,Commercial,122000.0,34.3,-117.9,791,4.78,15,Active
+NW-0483,James Spence,96900 Martin Villages Suite 087,sean62@example.net,Residential,521000.0,34.6,-118.2,747,4.03,15,Active
+NW-0484,Gloria King,5550 Amy Corner,jessicasimmons@example.com,Commercial,242000.0,34.3,-118.0,618,5.27,20,Defaulted
+NW-0485,Christopher White,26818 Kenneth Green,umclean@example.net,Residential,142000.0,34.4,-118.5,824,5.57,10,Active
+NW-0486,Elizabeth Cohen,204 Lewis Roads Apt. 732,dhouse@example.com,Residential,264000.0,33.8,-118.3,730,6.88,20,Active
+NW-0487,Adam Andersen,685 Rodriguez Wells,ramosjason@example.com,Commercial,186000.0,34.5,-117.9,690,6.79,20,Active
+NW-0488,William Tate,7617 Williams Tunnel,johnsonmichele@example.org,Commercial,1706000.0,33.8,-118.4,626,3.85,30,Paid Off
+NW-0489,Robert Stevenson,2001 Abigail Hill,xmcclure@example.com,Commercial,896000.0,34.6,-118.5,642,5.48,30,Active
+NW-0490,Jill Walters,6145 Young Island Apt. 236,kristy25@example.org,Commercial,440000.0,34.6,-118.3,804,4.41,20,Active
+NW-0491,Christian Nunez,8051 Park Viaduct Apt. 372,kevin02@example.org,Commercial,1445000.0,34.5,-117.9,648,4.28,20,Active
+NW-0492,Cheyenne Curry,876 Wall Alley Suite 081,gonzalezalexis@example.com,Commercial,471000.0,33.7,-118.5,782,7.64,15,Active
+NW-0493,Brianna Cisneros,78883 Joseph Field Apt. 456,sanderstheresa@example.com,Commercial,222000.0,34.0,-118.7,640,3.71,30,Active
+NW-0494,Kelly Schultz,201 Tucker Cliffs,nancyrogers@example.net,Commercial,1496000.0,34.0,-118.0,740,5.6,30,Active
+NW-0495,Katie Dixon,0085 Reynolds Stravenue Apt. 406,hernandezandrea@example.org,Commercial,681000.0,34.1,-117.9,595,4.34,15,Active
+NW-0496,John Wise,5964 Lee Isle Apt. 867,juan78@example.com,Commercial,193000.0,33.8,-118.8,673,7.9,10,Defaulted
+NW-0497,Dr. Ryan Haley PhD,484 Gibson Springs,sstein@example.org,Commercial,380000.0,34.7,-118.6,717,6.29,30,Active
+NW-0498,Robert Larson,228 Dylan Lake Apt. 182,nguyentimothy@example.com,Residential,220000.0,34.3,-118.8,617,4.66,30,Defaulted
+NW-0499,Casey Henry,89575 Christopher Ranch Apt. 056,valeriebarnes@example.net,Commercial,146000.0,34.0,-118.5,706,6.01,10,Paid Off

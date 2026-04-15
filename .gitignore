@@ -1,0 +1,39 @@
+# ── Environment & secrets ─────────────────────────────────────────────────────
+# Ignores files named `.env` only; `.env.example` templates remain tracked.
+**/.env
+
+# ── Python (backend) ────────────────────────────────────────────────────────
+backend/.venv/
+backend/**/__pycache__/
+**/*.py[cod]
+*$py.class
+backend/.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+*.egg
+
+# Backend artifacts (match former backend/.gitignore scope)
+backend/**/*.csv
+
+# ── Node / frontend ───────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Logs & OS ─────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Editors & IDEs ────────────────────────────────────────────────────────────
+.idea/
+*.swp
+*.swo
+*~
